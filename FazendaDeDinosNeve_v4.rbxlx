@@ -1,0 +1,3812 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+<Meta name="ExplicitAutoJoints">true</Meta>
+<Item class="Workspace" referent="RBX270"><Properties><string name="Name">Workspace</string></Properties>
+<Item class="Part" referent="RBX1"><Properties>
+<string name="Name">Baseplate</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4292996858</Color3uint8>
+<CoordinateFrame name="CFrame"><X>0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>600</X><Y>2</Y><Z>600</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX2"><Properties>
+<string name="Name">Path</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288073195</Color3uint8>
+<CoordinateFrame name="CFrame"><X>0</X><Y>0.2</Y><Z>-60</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>16</X><Y>0.4</Y><Z>200</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="SpawnLocation" referent="RBX3"><Properties>
+<string name="Name">SpawnLocation</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>40</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>12</X><Y>1</Y><Z>12</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+<bool name="Neutral">true</bool><int name="Duration">0</int>
+</Properties></Item><Item class="Folder" referent="RBX13"><Properties><string name="Name">World</string></Properties>
+<Item class="Part" referent="RBX4"><Properties>
+<string name="Name">ShopStand</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4282155730</Color3uint8>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.4</Y><Z>-12</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>10</X><Y>6</Y><Z>4</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX5"><Properties>
+<string name="Name">ShopRoof</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4293982975</Color3uint8>
+<CoordinateFrame name="CFrame"><X>0</X><Y>6.9</Y><Z>-12</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>12</X><Y>1</Y><Z>6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX6"><Properties>
+<string name="Name">FusionMachine</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4286727870</Color3uint8>
+<CoordinateFrame name="CFrame"><X>0</X><Y>4.4</Y><Z>-62</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>9</X><Y>8</Y><Z>9</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX7"><Properties>
+<string name="Name">FusionScreen</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4284147455</Color3uint8>
+<CoordinateFrame name="CFrame"><X>0</X><Y>6.4</Y><Z>-57.2</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>7</X><Y>3</Y><Z>0.5</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX8"><Properties>
+<string name="Name">Chest</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4294950400</Color3uint8>
+<CoordinateFrame name="CFrame"><X>0</X><Y>1.9</Y><Z>-112</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>5</X><Y>3</Y><Z>3</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX9"><Properties>
+<string name="Name">ChestLid</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4291330560</Color3uint8>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.9</Y><Z>-112</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>5.2</X><Y>1</Y><Z>3.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX10"><Properties>
+<string name="Name">WildPen</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4289383910</Color3uint8>
+<CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>-180</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>70</X><Y>1</Y><Z>44</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX11"><Properties>
+<string name="Name">DinoGate</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4280821815</Color3uint8>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.5</Y><Z>-201</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>14</X><Y>7</Y><Z>2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX12"><Properties>
+<string name="Name">DinoGateGlow</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4284147455</Color3uint8>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3</Y><Z>-199.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>9</X><Y>5</Y><Z>0.4</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item>
+</Item><Item class="Folder" referent="RBX268"><Properties><string name="Name">Pens</string></Properties>
+<Item class="Part" referent="RBX14"><Properties>
+<string name="Name">Pen1</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4289385195</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45</X><Y>0.5</Y><Z>-20</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40</X><Y>1</Y><Z>40</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX49"><Properties>
+<string name="Name">Pen2</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4289385195</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45</X><Y>0.5</Y><Z>-70</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40</X><Y>1</Y><Z>40</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX84"><Properties>
+<string name="Name">Pen3</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4289385195</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45</X><Y>0.5</Y><Z>-120</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40</X><Y>1</Y><Z>40</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX119"><Properties>
+<string name="Name">Pen4</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4289385195</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45</X><Y>0.5</Y><Z>-20</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40</X><Y>1</Y><Z>40</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX154"><Properties>
+<string name="Name">Pen5</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4289385195</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45</X><Y>0.5</Y><Z>-70</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40</X><Y>1</Y><Z>40</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX189"><Properties>
+<string name="Name">Pen6</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4289385195</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45</X><Y>0.5</Y><Z>-120</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40</X><Y>1</Y><Z>40</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item>
+</Item><Item class="Folder" referent="RBX269"><Properties><string name="Name">Fences</string></Properties>
+<Item class="Part" referent="RBX15"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX16"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-57.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX17"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-49.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX18"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-41.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX19"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-33.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX20"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX21"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45.0</X><Y>3.0</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX22"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45.0</X><Y>4.6</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX23"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX24"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-57.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX25"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-49.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX26"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-41.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX27"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-33.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX28"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX29"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45.0</X><Y>3.0</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX30"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45.0</X><Y>4.6</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX31"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX32"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-32.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX33"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-24.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX34"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-16.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX35"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-8.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX36"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX37"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.0</Y><Z>-20.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>40.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX38"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>4.6</Y><Z>-20.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>40.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX39"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX40"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-32.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX41"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-24.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX42"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.0</Y><Z>-32.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX43"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>4.6</Y><Z>-32.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX44"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-16.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX45"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-8.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX46"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX47"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.0</Y><Z>-8.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX48"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>4.6</Y><Z>-8.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX50"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX51"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-57.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX52"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-49.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX53"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-41.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX54"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-33.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX55"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX56"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45.0</X><Y>3.0</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX57"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45.0</X><Y>4.6</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX58"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX59"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-57.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX60"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-49.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX61"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-41.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX62"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-33.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX63"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX64"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45.0</X><Y>3.0</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX65"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45.0</X><Y>4.6</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX66"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX67"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-82.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX68"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-74.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX69"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-66.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX70"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-58.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX71"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX72"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.0</Y><Z>-70.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>40.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX73"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>4.6</Y><Z>-70.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>40.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX74"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX75"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-82.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX76"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-74.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX77"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.0</Y><Z>-82.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX78"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>4.6</Y><Z>-82.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX79"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-66.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX80"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-58.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX81"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX82"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.0</Y><Z>-58.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX83"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>4.6</Y><Z>-58.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX85"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX86"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-57.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX87"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-49.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX88"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-41.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX89"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-33.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX90"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX91"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45.0</X><Y>3.0</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX92"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45.0</X><Y>4.6</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX93"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX94"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-57.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX95"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-49.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX96"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-41.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX97"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-33.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX98"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX99"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45.0</X><Y>3.0</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX100"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-45.0</X><Y>4.6</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX101"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX102"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-132.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX103"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-124.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX104"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-116.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX105"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-108.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX106"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX107"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>3.0</Y><Z>-120.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>40.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX108"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-65.0</X><Y>4.6</Y><Z>-120.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>40.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX109"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX110"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-132.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX111"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-124.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX112"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.0</Y><Z>-132.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX113"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>4.6</Y><Z>-132.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX114"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-116.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX115"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-108.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX116"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX117"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>3.0</Y><Z>-108.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX118"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-25.0</X><Y>4.6</Y><Z>-108.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX120"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX121"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>33.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX122"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>41.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX123"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>49.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX124"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>57.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX125"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX126"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45.0</X><Y>3.0</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX127"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45.0</X><Y>4.6</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX128"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX129"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>33.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX130"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>41.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX131"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>49.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX132"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>57.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX133"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX134"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45.0</X><Y>3.0</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX135"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45.0</X><Y>4.6</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX136"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX137"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-32.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX138"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-24.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX139"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-16.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX140"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-8.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX141"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX142"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.0</Y><Z>-20.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>40.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX143"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>4.6</Y><Z>-20.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>40.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX144"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-40.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX145"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-32.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX146"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-24.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX147"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.0</Y><Z>-32.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX148"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>4.6</Y><Z>-32.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX149"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-16.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX150"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-8.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX151"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>0.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX152"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.0</Y><Z>-8.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX153"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>4.6</Y><Z>-8.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX155"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX156"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>33.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX157"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>41.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX158"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>49.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX159"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>57.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX160"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX161"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45.0</X><Y>3.0</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX162"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45.0</X><Y>4.6</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX163"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX164"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>33.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX165"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>41.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX166"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>49.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX167"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>57.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX168"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX169"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45.0</X><Y>3.0</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX170"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45.0</X><Y>4.6</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX171"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX172"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-82.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX173"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-74.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX174"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-66.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX175"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-58.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX176"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX177"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.0</Y><Z>-70.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>40.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX178"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>4.6</Y><Z>-70.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>40.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX179"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-90.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX180"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-82.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX181"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-74.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX182"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.0</Y><Z>-82.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX183"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>4.6</Y><Z>-82.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX184"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-66.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX185"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-58.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX186"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-50.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX187"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.0</Y><Z>-58.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX188"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>4.6</Y><Z>-58.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX190"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX191"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>33.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX192"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>41.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX193"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>49.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX194"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>57.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX195"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX196"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45.0</X><Y>3.0</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX197"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45.0</X><Y>4.6</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX198"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX199"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>33.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX200"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>41.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX201"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>49.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX202"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>57.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX203"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX204"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45.0</X><Y>3.0</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX205"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>45.0</X><Y>4.6</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>40.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX206"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX207"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-132.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX208"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-124.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX209"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-116.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX210"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-108.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX211"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX212"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.0</Y><Z>-120.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>40.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX213"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>65.0</X><Y>4.6</Y><Z>-120.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>40.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX214"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-140.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX215"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-132.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX216"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-124.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX217"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.0</Y><Z>-132.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX218"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>4.6</Y><Z>-132.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX219"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-116.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX220"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-108.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX221"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.25</Y><Z>-100.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX222"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>3.0</Y><Z>-108.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX223"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>25.0</X><Y>4.6</Y><Z>-108.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>16.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX224"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-35.0</X><Y>3.25</Y><Z>-203.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX225"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-27.22222222222222</X><Y>3.25</Y><Z>-203.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX226"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-19.444444444444443</X><Y>3.25</Y><Z>-203.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX227"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-11.666666666666668</X><Y>3.25</Y><Z>-203.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX228"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-3.8888888888888893</X><Y>3.25</Y><Z>-203.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX229"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>3.888888888888893</X><Y>3.25</Y><Z>-203.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX230"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>11.666666666666664</X><Y>3.25</Y><Z>-203.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX231"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>19.444444444444443</X><Y>3.25</Y><Z>-203.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX232"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>27.22222222222222</X><Y>3.25</Y><Z>-203.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX233"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>35.0</X><Y>3.25</Y><Z>-203.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX234"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>0.0</X><Y>3.0</Y><Z>-203.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>70.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX235"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>0.0</X><Y>4.6</Y><Z>-203.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>70.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX236"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-35.0</X><Y>3.25</Y><Z>-203.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX237"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-35.0</X><Y>3.25</Y><Z>-195.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX238"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-35.0</X><Y>3.25</Y><Z>-188.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX239"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-35.0</X><Y>3.25</Y><Z>-180.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX240"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-35.0</X><Y>3.25</Y><Z>-173.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX241"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-35.0</X><Y>3.25</Y><Z>-165.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX242"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-35.0</X><Y>3.25</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX243"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-35.0</X><Y>3.0</Y><Z>-180.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>45.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX244"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-35.0</X><Y>4.6</Y><Z>-180.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>45.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX245"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>35.0</X><Y>3.25</Y><Z>-203.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX246"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>35.0</X><Y>3.25</Y><Z>-195.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX247"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>35.0</X><Y>3.25</Y><Z>-188.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX248"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>35.0</X><Y>3.25</Y><Z>-180.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX249"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>35.0</X><Y>3.25</Y><Z>-173.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX250"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>35.0</X><Y>3.25</Y><Z>-165.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX251"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>35.0</X><Y>3.25</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX252"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>35.0</X><Y>3.0</Y><Z>-180.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>45.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX253"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>35.0</X><Y>4.6</Y><Z>-180.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>0.6</X><Y>0.6</Y><Z>45.0</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX254"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-35.0</X><Y>3.25</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX255"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-27.75</X><Y>3.25</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX256"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-20.5</X><Y>3.25</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX257"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-13.25</X><Y>3.25</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX258"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-6.0</X><Y>3.25</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX259"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-20.5</X><Y>3.0</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>29.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX260"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>-20.5</X><Y>4.6</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>29.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX261"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>6.0</X><Y>3.25</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX262"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>13.25</X><Y>3.25</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX263"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>20.5</X><Y>3.25</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX264"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>27.75</X><Y>3.25</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX265"><Properties>
+<string name="Name">Post</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4288046140</Color3uint8>
+<CoordinateFrame name="CFrame"><X>35.0</X><Y>3.25</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>1.2</X><Y>4.5</Y><Z>1.2</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX266"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>20.5</X><Y>3.0</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>29.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item><Item class="Part" referent="RBX267"><Properties>
+<string name="Name">Rail</string>
+<bool name="Anchored">true</bool>
+<Color3uint8 name="Color3uint8">4290347600</Color3uint8>
+<CoordinateFrame name="CFrame"><X>20.5</X><Y>4.6</Y><Z>-158.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="size"><X>29.0</X><Y>0.6</Y><Z>0.6</Z></Vector3>
+<token name="Material">256</token>
+<token name="TopSurface">3</token><token name="BottomSurface">0</token>
+
+</Properties></Item>
+</Item>
+</Item>
+<Item class="ReplicatedStorage" referent="RBX271"><Properties><string name="Name">ReplicatedStorage</string></Properties>
+<Item class="ModuleScript" referent="RBX272"><Properties>
+<string name="Name">PetConfig</string>
+<ProtectedString name="Source"><![CDATA[-- ReplicatedStorage/PetConfig (ModuleScript)
+local Config = {}
+
+Config.BaseCapacity = 6
+Config.CapacityPerLevel = 2
+Config.UpgradeIncomeBonus = 0.1
+Config.UpgradeCosts = { 500, 2500, 10000, 40000, 150000, 500000 }
+Config.WildMax = 6
+Config.WildInterval = 8
+Config.WildLifetime = 90
+Config.Weights = { 40, 25, 15, 10, 6, 3, 1 }
+Config.FuseAmount = 3
+Config.GoldMultiplier = 4
+Config.SellRatio = 0.5
+Config.ChestCooldown = 300
+Config.ChestReward = 250
+Config.StartMoney = 100
+
+Config.Pets = {
+	{ Name = "Compy",        Price = 50,     Income = 1,    Color = Color3.fromRGB(120, 200, 90),  Size = Vector3.new(1.5, 1.5, 2.5), Feature = "none" },
+	{ Name = "Velociraptor", Price = 150,    Income = 3,    Color = Color3.fromRGB(200, 120, 60),  Size = Vector3.new(1.8, 2.2, 3.2), Feature = "none" },
+	{ Name = "Dilofossauro", Price = 500,    Income = 8,    Color = Color3.fromRGB(80, 170, 170),  Size = Vector3.new(2.2, 2.5, 3.5), Feature = "crest" },
+	{ Name = "Estegossauro", Price = 1500,   Income = 20,   Color = Color3.fromRGB(110, 150, 70),  Size = Vector3.new(3, 2.8, 4.5),   Feature = "plates" },
+	{ Name = "Triceratops",  Price = 5000,   Income = 60,   Color = Color3.fromRGB(160, 130, 100), Size = Vector3.new(3.5, 3.5, 5),   Feature = "horns" },
+	{ Name = "T-Rex",        Price = 20000,  Income = 220,  Color = Color3.fromRGB(150, 70, 50),   Size = Vector3.new(4, 4.5, 6),     Feature = "trex" },
+	{ Name = "Espinossauro", Price = 100000, Income = 1000, Color = Color3.fromRGB(60, 100, 160),  Size = Vector3.new(4, 4, 7),       Feature = "sail" },
+}
+
+Config.ByName = {}
+for i, pet in ipairs(Config.Pets) do
+	pet.Order = i
+	Config.ByName[pet.Name] = pet
+end
+
+-- Stat: Bought, Owned, Chest, Earned, Fused, IndexCount
+Config.Quests = {
+	{ Text = "Comprar um dinossauro", Stat = "Bought",     Goal = 1,     Reward = 100 },
+	{ Text = "Ter 3 dinossauros na fazenda",       Stat = "Owned",      Goal = 3,     Reward = 300 },
+	{ Text = "Abrir o baú grátis",             Stat = "Chest",      Goal = 1,     Reward = 300 },
+	{ Text = "Ganhar $1.000 com a fazenda",    Stat = "Earned",     Goal = 1000,  Reward = 500 },
+	{ Text = "Melhorar a fazenda uma vez",     Stat = "BaseLevel",  Goal = 1,     Reward = 1500 },
+	{ Text = "Fundir 3 dinossauros iguais",        Stat = "Fused",      Goal = 1,     Reward = 1000 },
+	{ Text = "Descobrir 6 itens no índice",    Stat = "IndexCount", Goal = 6,     Reward = 2000 },
+	{ Text = "Ganhar $50.000 com a fazenda",   Stat = "Earned",     Goal = 50000, Reward = 10000 },
+}
+
+function Config.capacity(level)
+	return Config.BaseCapacity + Config.CapacityPerLevel * (level or 0)
+end
+
+function Config.incomeMultiplier(level)
+	return 1 + Config.UpgradeIncomeBonus * (level or 0)
+end
+
+function Config.format(n)
+	n = math.floor(n)
+	local suffixes = { { 1e12, "T" }, { 1e9, "B" }, { 1e6, "M" }, { 1e3, "K" } }
+	for _, s in ipairs(suffixes) do
+		if n >= s[1] then
+			local text = string.format("%.1f%s", n / s[1], s[2])
+			text = text:gsub("%.0", "")
+			return text
+		end
+	end
+	return tostring(n)
+end
+
+function Config.petIncome(pet)
+	local cfg = Config.ByName[pet.Name]
+	if not cfg then
+		return 0
+	end
+	return cfg.Income * (pet.Gold and Config.GoldMultiplier or 1)
+end
+
+return Config
+]]></ProtectedString>
+</Properties></Item>
+</Item>
+<Item class="ServerScriptService" referent="RBX273"><Properties><string name="Name">ServerScriptService</string></Properties>
+<Item class="Script" referent="RBX274"><Properties>
+<string name="Name">GameServer</string>
+<ProtectedString name="Source"><![CDATA[-- ServerScriptService/GameServer (Script)
+local Players = game:GetService("Players")
+local RS = game:GetService("ReplicatedStorage")
+local TweenService = game:GetService("TweenService")
+
+local Config = require(RS:WaitForChild("PetConfig"))
+
+---------------------------------------------------------------------
+-- Remotes
+---------------------------------------------------------------------
+local Remotes = Instance.new("Folder")
+Remotes.Name = "Remotes"
+Remotes.Parent = RS
+
+local function newRemote(name)
+	local r = Instance.new("RemoteEvent")
+	r.Name = name
+	r.Parent = Remotes
+	return r
+end
+
+local StateRE = newRemote("State")
+local BuyRE = newRemote("Buy")
+local SellRE = newRemote("Sell")
+local FuseRE = newRemote("Fuse")
+local ToastRE = newRemote("Toast")
+local OpenRE = newRemote("Open")
+
+---------------------------------------------------------------------
+-- Dados
+---------------------------------------------------------------------
+-- DataStore é opcional: se o ambiente bloquear, o jogo roda normalmente sem salvar
+local store
+pcall(function()
+	local DSS = game:GetService("DataStoreService")
+	store = DSS:GetDataStore("FazendaPets_v1")
+end)
+
+local sessions = {}
+
+local function defaultData()
+	return {
+		Money = Config.StartMoney,
+		Pets = {},
+		NextId = 1,
+		Index = {},
+		Stats = { Bought = 0, Fused = 0, Chest = 0, Earned = 0 },
+		QuestIndex = 1,
+		ChestNext = 0,
+		BaseLevel = 0,
+	}
+end
+
+local function loadData(player)
+	local data = defaultData()
+	if store then
+		local ok, saved = pcall(function()
+			return store:GetAsync("u" .. player.UserId)
+		end)
+		if ok and type(saved) == "table" then
+			for k, v in pairs(saved) do
+				data[k] = v
+			end
+			local base = defaultData()
+			for k, v in pairs(base.Stats) do
+				if type(data.Stats[k]) ~= "number" then
+					data.Stats[k] = v
+				end
+			end
+			local clean = {}
+			for _, p in ipairs(data.Pets) do
+				if type(p) == "table" and Config.ByName[p.Name] then
+					table.insert(clean, p)
+				end
+			end
+			data.Pets = clean
+		end
+	end
+	return data
+end
+
+local function saveData(player)
+	local data = sessions[player]
+	if not data or not store then
+		return
+	end
+	pcall(function()
+		store:SetAsync("u" .. player.UserId, data)
+	end)
+end
+
+---------------------------------------------------------------------
+-- Utilidades
+---------------------------------------------------------------------
+local function statValue(data, stat)
+	if stat == "Owned" then
+		return #data.Pets
+	elseif stat == "BaseLevel" then
+		return data.BaseLevel or 0
+	elseif stat == "IndexCount" then
+		local n = 0
+		for _ in pairs(data.Index) do
+			n += 1
+		end
+		return n
+	end
+	return data.Stats[stat] or 0
+end
+
+local function totalIncome(data)
+	local total = 0
+	for _, p in ipairs(data.Pets) do
+		total += Config.petIncome(p)
+	end
+	return total * Config.incomeMultiplier(data.BaseLevel)
+end
+
+local function toast(player, msg)
+	ToastRE:FireClient(player, msg)
+end
+
+local function checkQuests(player, data)
+	while true do
+		local q = Config.Quests[data.QuestIndex]
+		if not q or statValue(data, q.Stat) < q.Goal then
+			break
+		end
+		data.Money += q.Reward
+		data.QuestIndex += 1
+		toast(player, "Missão completa! +$" .. Config.format(q.Reward))
+	end
+end
+
+local updatePad
+
+local function pushState(player)
+	local data = sessions[player]
+	if not data then
+		return
+	end
+	checkQuests(player, data)
+	updatePad(player)
+	local q = Config.Quests[data.QuestIndex]
+	local ls = player:FindFirstChild("leaderstats")
+	if ls and ls:FindFirstChild("Dinheiro") then
+		ls.Dinheiro.Value = math.floor(data.Money)
+	end
+	StateRE:FireClient(player, {
+		Money = data.Money,
+		Income = totalIncome(data),
+		Pets = data.Pets,
+		Index = data.Index,
+		QuestIndex = data.QuestIndex,
+		QuestTotal = #Config.Quests,
+		QuestText = q and q.Text or "Todas as missões concluídas!",
+		QuestProgress = q and math.min(statValue(data, q.Stat), q.Goal) or 0,
+		QuestGoal = q and q.Goal or 0,
+		ChestNext = data.ChestNext,
+		BaseLevel = data.BaseLevel or 0,
+		Capacity = Config.capacity(data.BaseLevel),
+	})
+end
+
+---------------------------------------------------------------------
+-- Cercados e pets visuais
+---------------------------------------------------------------------
+local penFolder = workspace:WaitForChild("Pens")
+local petsRoot = Instance.new("Folder")
+petsRoot.Name = "PlayerPets"
+petsRoot.Parent = workspace
+
+local penOwners = {}
+local playerPen = {}
+
+local function assignPen(player)
+	local pens = penFolder:GetChildren()
+	table.sort(pens, function(a, b)
+		return a.Name < b.Name
+	end)
+	for _, pen in ipairs(pens) do
+		if not penOwners[pen] then
+			penOwners[pen] = player
+			local gui = Instance.new("BillboardGui")
+			gui.Name = "OwnerSign"
+			gui.Size = UDim2.fromOffset(240, 50)
+			gui.StudsOffset = Vector3.new(0, 10, 0)
+			gui.AlwaysOnTop = true
+			gui.MaxDistance = 140
+			gui.Parent = pen
+			local label = Instance.new("TextLabel")
+			label.Size = UDim2.fromScale(1, 1)
+			label.BackgroundTransparency = 1
+			label.Font = Enum.Font.FredokaOne
+			label.TextSize = 22
+			label.TextColor3 = Color3.new(1, 1, 1)
+			label.TextStrokeTransparency = 0
+			label.Text = "Fazenda de " .. player.DisplayName
+			label.Parent = gui
+			return pen
+		end
+	end
+	return pens[1]
+end
+
+local function releasePen(player)
+	for pen, owner in pairs(penOwners) do
+		if owner == player then
+			penOwners[pen] = nil
+			local sign = pen:FindFirstChild("OwnerSign")
+			if sign then
+				sign:Destroy()
+			end
+		end
+	end
+	playerPen[player] = nil
+end
+
+local function wander(body, pen)
+	task.spawn(function()
+		local rng = Random.new()
+		while body.Parent do
+			local half = pen.Size * 0.5 - Vector3.new(5, 0, 5)
+			local y = pen.Position.Y + pen.Size.Y / 2 + 1 + body.Size.Y / 2
+			local target = Vector3.new(
+				pen.Position.X + rng:NextNumber(-half.X, half.X),
+				y,
+				pen.Position.Z + rng:NextNumber(-half.Z, half.Z)
+			)
+			local dir = Vector3.new(target.X - body.Position.X, 0, target.Z - body.Position.Z)
+			if dir.Magnitude < 0.5 then
+				dir = Vector3.new(0, 0, -1)
+			else
+				dir = dir.Unit
+			end
+			local t = math.max((target - body.Position).Magnitude / 5, 0.5)
+			local tween = TweenService:Create(
+				body,
+				TweenInfo.new(t, Enum.EasingStyle.Linear),
+				{ CFrame = CFrame.lookAt(target, target + dir) }
+			)
+			tween:Play()
+			task.wait(t + rng:NextNumber(0.5, 2.5))
+		end
+	end)
+end
+
+local LEG = 1
+
+local function buildPet(petData, pen, parentFolder, startPos)
+	local cfg = Config.ByName[petData.Name]
+	if not cfg then
+		return
+	end
+	local rng = Random.new()
+	local gold = Color3.fromRGB(255, 205, 50)
+	local color = petData.Gold and gold or cfg.Color
+	local accent = petData.Gold and Color3.fromRGB(255, 240, 150) or Color3.fromRGB(235, 130, 40)
+	local cream = petData.Gold and Color3.fromRGB(255, 240, 150) or Color3.fromRGB(240, 230, 200)
+	local material = Enum.Material.Plastic
+
+	local model = Instance.new("Model")
+	model.Name = petData.Name
+
+	local size = cfg.Size
+	local startX = startPos and startPos.X or (pen.Position.X + rng:NextNumber(-12, 12))
+	local startZ = startPos and startPos.Z or (pen.Position.Z + rng:NextNumber(-12, 12))
+	local start = Vector3.new(startX, pen.Position.Y + pen.Size.Y / 2 + LEG + size.Y / 2, startZ)
+	local base = CFrame.new(start)
+
+	local function makePart(name, psize, offset, c)
+		local p = Instance.new("Part")
+		p.Name = name
+		p.Size = psize
+		p.CFrame = base * offset
+		p.Color = c
+		p.Material = material
+		-- studs nas peças grandes; peças minúsculas (olhos) ficam lisas
+		p.TopSurface = (psize.X >= 1 and psize.Z >= 1) and Enum.SurfaceType.Studs or Enum.SurfaceType.Smooth
+		p.BottomSurface = Enum.SurfaceType.Smooth
+		p.CanCollide = false
+		p.Parent = model
+		return p
+	end
+
+	local body = makePart("Body", size, CFrame.new(), color)
+	body.Anchored = true
+	local extras = {}
+
+	local headSize = math.min(size.X, size.Y) * 0.8 + 0.2
+	if cfg.Feature == "trex" then
+		headSize = headSize * 1.3
+	end
+	local headY = size.Y * 0.35
+	local headZ = -(size.Z / 2 + headSize * 0.3)
+	table.insert(extras, makePart("Head", Vector3.new(headSize, headSize, headSize), CFrame.new(0, headY, headZ), color))
+
+	-- olhos
+	local eyeZ = headZ - headSize / 2
+	local eyeY = headY + headSize * 0.15
+	local black = Color3.fromRGB(20, 20, 20)
+	table.insert(extras, makePart("EyeL", Vector3.new(0.3, 0.3, 0.2), CFrame.new(-headSize * 0.25, eyeY, eyeZ), black))
+	table.insert(extras, makePart("EyeR", Vector3.new(0.3, 0.3, 0.2), CFrame.new(headSize * 0.25, eyeY, eyeZ), black))
+
+	-- focinho
+	table.insert(extras, makePart("Snout", Vector3.new(headSize * 0.7, headSize * 0.45, headSize * 0.5), CFrame.new(0, headY - headSize * 0.2, eyeZ - headSize * 0.1), color))
+
+	-- cauda
+	table.insert(extras, makePart("Tail", Vector3.new(size.X * 0.55, size.Y * 0.5, size.Z * 0.7), CFrame.new(0, -size.Y * 0.1, size.Z / 2 + size.Z * 0.3), color))
+	table.insert(extras, makePart("TailTip", Vector3.new(size.X * 0.3, size.Y * 0.3, size.Z * 0.5), CFrame.new(0, -size.Y * 0.15, size.Z / 2 + size.Z * 0.75), color))
+
+	-- pernas
+	for _, sx in ipairs({ -1, 1 }) do
+		for _, sz in ipairs({ -1, 1 }) do
+			table.insert(extras, makePart("Leg", Vector3.new(0.7, LEG, 0.7), CFrame.new(sx * size.X * 0.3, -(size.Y / 2 + LEG / 2), sz * size.Z * 0.3), color))
+		end
+	end
+
+	-- detalhes de cada espécie
+	if cfg.Feature == "plates" then
+		for i = 1, 5 do
+			local z = -size.Z * 0.35 + (i - 1) * size.Z * 0.18
+			table.insert(extras, makePart("Plate", Vector3.new(0.3, 1.3, 0.9), CFrame.new(0, size.Y / 2 + 0.6, z), accent))
+		end
+	elseif cfg.Feature == "horns" then
+		for _, sx in ipairs({ -1, 1 }) do
+			table.insert(extras, makePart("Horn", Vector3.new(0.35, 1.2, 0.35), CFrame.new(sx * headSize * 0.3, headY + headSize / 2 + 0.4, headZ - headSize * 0.2), cream))
+		end
+		table.insert(extras, makePart("NoseHorn", Vector3.new(0.35, 0.8, 0.35), CFrame.new(0, headY, eyeZ - headSize * 0.35), cream))
+		table.insert(extras, makePart("Frill", Vector3.new(headSize * 1.3, headSize * 1.1, 0.3), CFrame.new(0, headY + headSize * 0.1, headZ + headSize * 0.55), accent))
+	elseif cfg.Feature == "crest" then
+		table.insert(extras, makePart("Crest", Vector3.new(0.3, 0.8, headSize * 0.7), CFrame.new(0, headY + headSize / 2 + 0.3, headZ), accent))
+	elseif cfg.Feature == "sail" then
+		table.insert(extras, makePart("Sail", Vector3.new(0.3, size.Y * 0.9, size.Z * 0.6), CFrame.new(0, size.Y / 2 + size.Y * 0.4, 0), accent))
+	elseif cfg.Feature == "trex" then
+		for _, sx in ipairs({ -1, 1 }) do
+			table.insert(extras, makePart("Arm", Vector3.new(0.4, 0.4, 1), CFrame.new(sx * size.X * 0.35, -size.Y * 0.1, -size.Z * 0.45), color))
+		end
+	end
+
+	for _, p in ipairs(extras) do
+		local weld = Instance.new("WeldConstraint")
+		weld.Part0 = body
+		weld.Part1 = p
+		weld.Parent = p
+	end
+
+	local gui = Instance.new("BillboardGui")
+	gui.Size = UDim2.fromOffset(170, 44)
+	gui.StudsOffset = Vector3.new(0, size.Y / 2 + headSize * 0.5 + 2, 0)
+	gui.MaxDistance = 80
+	gui.Adornee = body
+	gui.Parent = body
+	local label = Instance.new("TextLabel")
+	label.Size = UDim2.fromScale(1, 1)
+	label.BackgroundTransparency = 1
+	label.Font = Enum.Font.FredokaOne
+	label.TextSize = 16
+	label.TextColor3 = petData.Gold and Color3.fromRGB(255, 215, 80) or Color3.new(1, 1, 1)
+	label.TextStrokeTransparency = 0
+	label.Text = (petData.Gold and "★ " or "") .. petData.Name .. "\n+$" .. Config.format(Config.petIncome(petData)) .. "/s"
+	label.Parent = gui
+
+	model.PrimaryPart = body
+	model.Parent = parentFolder
+	wander(body, pen)
+	return model
+end
+
+local petModels = {}
+
+local function entrancePos(pen)
+	local side = pen.Position.X < 0 and 1 or -1
+	return Vector3.new(pen.Position.X + side * 18, 0, pen.Position.Z)
+end
+
+local function syncPets(player)
+	local data = sessions[player]
+	local pen = playerPen[player]
+	if not data or not pen then
+		return
+	end
+	local first = petModels[player] == nil
+	local models = petModels[player] or {}
+	petModels[player] = models
+	local folderName = tostring(player.UserId)
+	local folder = petsRoot:FindFirstChild(folderName)
+	if not folder then
+		folder = Instance.new("Folder")
+		folder.Name = folderName
+		folder.Parent = petsRoot
+	end
+	local present = {}
+	for _, p in ipairs(data.Pets) do
+		present[p.Id] = true
+		if not models[p.Id] then
+			-- pets novos saem pela entrada da base; os salvos aparecem espalhados
+			models[p.Id] = buildPet(p, pen, folder, (not first) and entrancePos(pen) or nil)
+		end
+	end
+	for id, model in pairs(models) do
+		if not present[id] then
+			if model then
+				model:Destroy()
+			end
+			models[id] = nil
+		end
+	end
+end
+
+local function refresh(player)
+	syncPets(player)
+	pushState(player)
+end
+
+---------------------------------------------------------------------
+-- Ações do jogador
+---------------------------------------------------------------------
+local function tryBuy(player, name)
+	local data = sessions[player]
+	if not data or type(name) ~= "string" then
+		return false
+	end
+	local cfg = Config.ByName[name]
+	if not cfg then
+		return false
+	end
+	if #data.Pets >= Config.capacity(data.BaseLevel) then
+		toast(player, "Sua fazenda está cheia! Melhore a base.")
+		return false
+	end
+	if data.Money < cfg.Price then
+		toast(player, "Dinheiro insuficiente!")
+		return false
+	end
+	data.Money -= cfg.Price
+	table.insert(data.Pets, { Id = data.NextId, Name = name, Gold = false })
+	data.NextId += 1
+	data.Index[name] = true
+	data.Stats.Bought += 1
+	toast(player, "Você comprou: " .. name)
+	refresh(player)
+	return true
+end
+
+BuyRE.OnServerEvent:Connect(function(player, name)
+	tryBuy(player, name)
+end)
+
+SellRE.OnServerEvent:Connect(function(player, id)
+	local data = sessions[player]
+	if not data or type(id) ~= "number" then
+		return
+	end
+	for i, p in ipairs(data.Pets) do
+		if p.Id == id then
+			local cfg = Config.ByName[p.Name]
+			local value = math.floor(cfg.Price * (p.Gold and Config.GoldMultiplier or 1) * Config.SellRatio)
+			table.remove(data.Pets, i)
+			data.Money += value
+			toast(player, "Vendido por $" .. Config.format(value))
+			refresh(player)
+			return
+		end
+	end
+end)
+
+FuseRE.OnServerEvent:Connect(function(player, name)
+	local data = sessions[player]
+	if not data or type(name) ~= "string" or not Config.ByName[name] then
+		return
+	end
+	local count = 0
+	for _, p in ipairs(data.Pets) do
+		if p.Name == name and not p.Gold then
+			count += 1
+		end
+	end
+	if count < Config.FuseAmount then
+		toast(player, "Você precisa de " .. Config.FuseAmount .. " " .. name .. " comuns!")
+		return
+	end
+	local removed = 0
+	for i = #data.Pets, 1, -1 do
+		local p = data.Pets[i]
+		if p.Name == name and not p.Gold and removed < Config.FuseAmount then
+			table.remove(data.Pets, i)
+			removed += 1
+		end
+	end
+	table.insert(data.Pets, { Id = data.NextId, Name = name, Gold = true })
+	data.NextId += 1
+	data.Index[name .. "_G"] = true
+	data.Stats.Fused += 1
+	toast(player, name .. " Dourado criado!")
+	refresh(player)
+end)
+
+---------------------------------------------------------------------
+-- Mundo: placas e interações
+---------------------------------------------------------------------
+local world = workspace:WaitForChild("World")
+
+local function addSign(part, text, offsetY)
+	local gui = Instance.new("BillboardGui")
+	gui.Size = UDim2.fromOffset(220, 50)
+	gui.StudsOffset = Vector3.new(0, offsetY, 0)
+	gui.AlwaysOnTop = true
+	gui.MaxDistance = 120
+	gui.Adornee = part
+	gui.Parent = part
+	local label = Instance.new("TextLabel")
+	label.Size = UDim2.fromScale(1, 1)
+	label.BackgroundTransparency = 1
+	label.Font = Enum.Font.FredokaOne
+	label.TextSize = 24
+	label.TextColor3 = Color3.new(1, 1, 1)
+	label.TextStrokeTransparency = 0
+	label.Text = text
+	label.Parent = gui
+end
+
+local function addPrompt(part, action, object, callback)
+	local pp = Instance.new("ProximityPrompt")
+	pp.ActionText = action
+	pp.ObjectText = object
+	pp.HoldDuration = 0
+	pp.MaxActivationDistance = 14
+	pp.RequiresLineOfSight = false
+	pp.Parent = part
+	pp.Triggered:Connect(callback)
+end
+
+local shop = world:WaitForChild("ShopStand")
+local fusion = world:WaitForChild("FusionMachine")
+local chest = world:WaitForChild("Chest")
+
+addSign(shop, "LOJA DE DINOS", 5)
+addSign(fusion, "MÁQUINA DE FUSÃO", 7)
+addSign(chest, "BAÚ GRÁTIS", 4)
+
+addPrompt(shop, "Abrir", "Loja de Dinos", function(player)
+	OpenRE:FireClient(player, "Shop")
+end)
+
+addPrompt(fusion, "Abrir", "Máquina de Fusão", function(player)
+	OpenRE:FireClient(player, "Fusion")
+end)
+
+addPrompt(chest, "Abrir", "Recompensa Gratuita", function(player)
+	local data = sessions[player]
+	if not data then
+		return
+	end
+	local now = os.time()
+	if now < data.ChestNext then
+		toast(player, "Volte em " .. (data.ChestNext - now) .. "s")
+		return
+	end
+	data.ChestNext = now + Config.ChestCooldown
+	data.Money += Config.ChestReward
+	data.Stats.Chest += 1
+	toast(player, "Baú aberto! +$" .. Config.format(Config.ChestReward))
+	pushState(player)
+end)
+
+---------------------------------------------------------------------
+-- Entrada e saída de jogadores
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+-- Base: melhorar fazenda
+---------------------------------------------------------------------
+local pads = {}
+
+local function upgradeText(data)
+	local level = data.BaseLevel or 0
+	local cost = Config.UpgradeCosts[level + 1]
+	if not cost then
+		return "Melhorar Fazenda\nNível máximo!"
+	end
+	return "Melhorar Fazenda\nNível " .. level .. " > " .. (level + 1) .. "  |  $" .. Config.format(cost)
+end
+
+function updatePad(player)
+	local pad = pads[player]
+	local data = sessions[player]
+	if not pad or not data then
+		return
+	end
+	local label = pad:FindFirstChild("PadGui") and pad.PadGui:FindFirstChild("Text")
+	local text = upgradeText(data)
+	if label and label.Text ~= text then
+		label.Text = text
+	end
+end
+
+local function createPad(player, pen)
+	local side = pen.Position.X < 0 and 1 or -1
+	local pad = Instance.new("Part")
+	pad.Name = "UpgradePad"
+	pad.Anchored = true
+	pad.Size = Vector3.new(5, 3, 5)
+	pad.Position = Vector3.new(pen.Position.X + side * 30, 1.5, pen.Position.Z)
+	pad.Color = Color3.fromRGB(255, 200, 40)
+	pad.Material = Enum.Material.Plastic
+	pad.TopSurface = Enum.SurfaceType.Studs
+	pad.Parent = pen
+
+	local gui = Instance.new("BillboardGui")
+	gui.Name = "PadGui"
+	gui.Size = UDim2.fromOffset(240, 60)
+	gui.StudsOffset = Vector3.new(0, 4, 0)
+	gui.AlwaysOnTop = true
+	gui.MaxDistance = 100
+	gui.Adornee = pad
+	gui.Parent = pad
+	local label = Instance.new("TextLabel")
+	label.Name = "Text"
+	label.Size = UDim2.fromScale(1, 1)
+	label.BackgroundTransparency = 1
+	label.Font = Enum.Font.FredokaOne
+	label.TextSize = 18
+	label.TextColor3 = Color3.fromRGB(255, 235, 120)
+	label.TextStrokeTransparency = 0
+	label.Text = ""
+	label.Parent = gui
+
+	local pp = Instance.new("ProximityPrompt")
+	pp.ActionText = "Melhorar"
+	pp.ObjectText = "Fazenda"
+	pp.HoldDuration = 0
+	pp.MaxActivationDistance = 12
+	pp.RequiresLineOfSight = false
+	pp.Parent = pad
+	pp.Triggered:Connect(function(who)
+		if who ~= player then
+			toast(who, "Essa não é a sua fazenda!")
+			return
+		end
+		local data = sessions[player]
+		if not data then
+			return
+		end
+		local level = data.BaseLevel or 0
+		local cost = Config.UpgradeCosts[level + 1]
+		if not cost then
+			toast(player, "Sua fazenda já está no nível máximo!")
+			return
+		end
+		if data.Money < cost then
+			toast(player, "Faltam $" .. Config.format(cost - data.Money))
+			return
+		end
+		data.Money -= cost
+		data.BaseLevel = level + 1
+		toast(player, "Fazenda nível " .. data.BaseLevel .. "! Vagas: " .. Config.capacity(data.BaseLevel))
+		pushState(player)
+	end)
+	pads[player] = pad
+end
+
+local function onPlayerAdded(player)
+	local ls = Instance.new("Folder")
+	ls.Name = "leaderstats"
+	ls.Parent = player
+	local cash = Instance.new("IntValue")
+	cash.Name = "Dinheiro"
+	cash.Parent = ls
+
+	local data = loadData(player)
+	sessions[player] = data
+	local pen = assignPen(player)
+	playerPen[player] = pen
+	if pen and penOwners[pen] == player then
+		createPad(player, pen)
+	end
+	refresh(player)
+end
+
+local function onPlayerRemoving(player)
+	saveData(player)
+	sessions[player] = nil
+	releasePen(player)
+	petModels[player] = nil
+	if pads[player] then
+		pads[player]:Destroy()
+		pads[player] = nil
+	end
+	local folder = petsRoot:FindFirstChild(tostring(player.UserId))
+	if folder then
+		folder:Destroy()
+	end
+end
+
+Players.PlayerAdded:Connect(onPlayerAdded)
+Players.PlayerRemoving:Connect(onPlayerRemoving)
+for _, player in ipairs(Players:GetPlayers()) do
+	task.spawn(onPlayerAdded, player)
+end
+
+game:BindToClose(function()
+	for player in pairs(sessions) do
+		saveData(player)
+	end
+end)
+
+---------------------------------------------------------------------
+-- Renda por segundo e autosave
+---------------------------------------------------------------------
+task.spawn(function()
+	while true do
+		task.wait(1)
+		for player, data in pairs(sessions) do
+			local income = totalIncome(data)
+			if income > 0 then
+				data.Money += income
+				data.Stats.Earned += income
+			end
+			pushState(player)
+		end
+	end
+end)
+
+task.spawn(function()
+	while true do
+		task.wait(60)
+		for player in pairs(sessions) do
+			saveData(player)
+		end
+	end
+end)
+
+---------------------------------------------------------------------
+-- Neve caindo
+---------------------------------------------------------------------
+do
+	local sky = Instance.new("Part")
+	sky.Name = "SnowEmitter"
+	sky.Anchored = true
+	sky.CanCollide = false
+	sky.CanQuery = false
+	sky.Transparency = 1
+	sky.Size = Vector3.new(320, 1, 320)
+	sky.Position = Vector3.new(0, 70, -50)
+	sky.Parent = workspace
+	local emitter = Instance.new("ParticleEmitter")
+	emitter.Rate = 180
+	emitter.Lifetime = NumberRange.new(9, 11)
+	emitter.Speed = NumberRange.new(6, 9)
+	emitter.EmitterDirection = Enum.NormalId.Bottom
+	emitter.SpreadAngle = Vector2.new(25, 25)
+	emitter.Size = NumberSequence.new(0.5)
+	emitter.Color = ColorSequence.new(Color3.new(1, 1, 1))
+	emitter.LightEmission = 0.4
+	emitter.Parent = sky
+end
+
+---------------------------------------------------------------------
+-- Recinto selvagem: dinossauros nascem no portão e saem andando
+---------------------------------------------------------------------
+local wildFolder = Instance.new("Folder")
+wildFolder.Name = "WildDinos"
+wildFolder.Parent = workspace
+
+local wildPen = world:WaitForChild("WildPen")
+local gate = world:WaitForChild("DinoGate")
+addSign(wildPen, "RECINTO SELVAGEM", 10)
+addSign(gate, "PORTÃO DOS DINOS", 6)
+
+local function weightedPick()
+	local total = 0
+	for _, w in ipairs(Config.Weights) do
+		total += w
+	end
+	local r = Random.new():NextNumber(0, total)
+	local acc = 0
+	for i, w in ipairs(Config.Weights) do
+		acc += w
+		if r <= acc then
+			return Config.Pets[i]
+		end
+	end
+	return Config.Pets[1]
+end
+
+local function spawnWild()
+	local cfg = weightedPick()
+	local model = buildPet(
+		{ Id = 0, Name = cfg.Name, Gold = false },
+		wildPen,
+		wildFolder,
+		Vector3.new(0, 0, gate.Position.Z + 3)
+	)
+	if not model then
+		return
+	end
+	local body = model.PrimaryPart
+
+	local pp = Instance.new("ProximityPrompt")
+	pp.ActionText = "Comprar"
+	pp.ObjectText = cfg.Name .. " - $" .. Config.format(cfg.Price)
+	pp.HoldDuration = 0.2
+	pp.MaxActivationDistance = 12
+	pp.RequiresLineOfSight = false
+	pp.Parent = body
+
+	local claimed = false
+	pp.Triggered:Connect(function(player)
+		if claimed then
+			return
+		end
+		if tryBuy(player, cfg.Name) then
+			claimed = true
+			model:Destroy()
+		end
+	end)
+
+	task.delay(Config.WildLifetime, function()
+		if model.Parent then
+			model:Destroy()
+		end
+	end)
+
+	if cfg.Order >= 5 then
+		ToastRE:FireAllClients("Um " .. cfg.Name .. " apareceu no recinto!")
+	end
+end
+
+task.spawn(function()
+	while true do
+		task.wait(Config.WildInterval)
+		if #wildFolder:GetChildren() < Config.WildMax and next(sessions) ~= nil then
+			spawnWild()
+		end
+	end
+end)
+]]></ProtectedString>
+</Properties></Item>
+</Item>
+<Item class="StarterPlayer" referent="RBX275"><Properties><string name="Name">StarterPlayer</string></Properties>
+<Item class="StarterPlayerScripts" referent="RBX276"><Properties><string name="Name">StarterPlayerScripts</string></Properties>
+<Item class="LocalScript" referent="RBX277"><Properties>
+<string name="Name">ClientUI</string>
+<ProtectedString name="Source"><![CDATA[-- StarterPlayer/StarterPlayerScripts/ClientUI (LocalScript)
+local Players = game:GetService("Players")
+local RS = game:GetService("ReplicatedStorage")
+
+local player = Players.LocalPlayer
+local Config = require(RS:WaitForChild("PetConfig"))
+local Remotes = RS:WaitForChild("Remotes")
+local StateRE = Remotes:WaitForChild("State")
+local BuyRE = Remotes:WaitForChild("Buy")
+local SellRE = Remotes:WaitForChild("Sell")
+local FuseRE = Remotes:WaitForChild("Fuse")
+local ToastRE = Remotes:WaitForChild("Toast")
+local OpenRE = Remotes:WaitForChild("Open")
+
+local state = nil
+local currentPanel = nil
+
+---------------------------------------------------------------------
+-- Helpers de UI
+---------------------------------------------------------------------
+local function make(class, props, parent)
+	local o = Instance.new(class)
+	for k, v in pairs(props) do
+		o[k] = v
+	end
+	if parent then
+		o.Parent = parent
+	end
+	return o
+end
+
+local function round(o, r)
+	make("UICorner", { CornerRadius = UDim.new(0, r or 8) }, o)
+end
+
+local function outline(o, color, thickness)
+	make("UIStroke", { Color = color or Color3.new(0, 0, 0), Thickness = thickness or 2 }, o)
+end
+
+local function label(parent, props)
+	local l = make("TextLabel", {
+		BackgroundTransparency = 1,
+		Font = Enum.Font.FredokaOne,
+		TextColor3 = Color3.new(1, 1, 1),
+		TextSize = 16,
+		TextXAlignment = Enum.TextXAlignment.Left,
+	}, parent)
+	for k, v in pairs(props) do
+		l[k] = v
+	end
+	return l
+end
+
+local function button(parent, text, color, props)
+	local b = make("TextButton", {
+		Text = text,
+		Font = Enum.Font.FredokaOne,
+		TextSize = 16,
+		TextColor3 = Color3.new(1, 1, 1),
+		BackgroundColor3 = color,
+		AutoButtonColor = true,
+	}, parent)
+	round(b, 8)
+	outline(b, Color3.fromRGB(20, 20, 20), 2)
+	for k, v in pairs(props or {}) do
+		b[k] = v
+	end
+	return b
+end
+
+---------------------------------------------------------------------
+-- Tela principal
+---------------------------------------------------------------------
+local gui = make("ScreenGui", { Name = "FazendaUI", ResetOnSpawn = false }, player:WaitForChild("PlayerGui"))
+
+-- Missão (topo)
+local quest = make("TextLabel", {
+	AnchorPoint = Vector2.new(0.5, 0),
+	Position = UDim2.new(0.5, 0, 0, 10),
+	Size = UDim2.fromOffset(360, 34),
+	BackgroundColor3 = Color3.fromRGB(30, 30, 35),
+	BackgroundTransparency = 0.15,
+	Font = Enum.Font.FredokaOne,
+	TextSize = 16,
+	TextColor3 = Color3.new(1, 1, 1),
+	Text = "Carregando...",
+}, gui)
+round(quest, 17)
+
+-- Aviso temporário
+local toastLabel = make("TextLabel", {
+	AnchorPoint = Vector2.new(0.5, 0),
+	Position = UDim2.new(0.5, 0, 0, 52),
+	Size = UDim2.fromOffset(320, 34),
+	BackgroundColor3 = Color3.fromRGB(20, 20, 25),
+	BackgroundTransparency = 0.1,
+	Font = Enum.Font.FredokaOne,
+	TextSize = 16,
+	TextColor3 = Color3.fromRGB(255, 235, 120),
+	Text = "",
+	Visible = false,
+}, gui)
+round(toastLabel, 10)
+
+local toastToken = 0
+local function showToast(msg)
+	toastToken += 1
+	local mine = toastToken
+	toastLabel.Text = msg
+	toastLabel.Visible = true
+	task.delay(2.5, function()
+		if toastToken == mine then
+			toastLabel.Visible = false
+		end
+	end)
+end
+
+-- Coluna da esquerda
+local left = make("Frame", {
+	Position = UDim2.new(0, 10, 0.2, 0),
+	Size = UDim2.fromOffset(150, 310),
+	BackgroundTransparency = 1,
+}, gui)
+make("UIListLayout", { Padding = UDim.new(0, 6), SortOrder = Enum.SortOrder.LayoutOrder }, left)
+
+local function sideButton(text, color, order, mode)
+	local b = button(left, text, color, { Size = UDim2.new(1, 0, 0, 38), LayoutOrder = order })
+	b.MouseButton1Click:Connect(function()
+		if currentPanel == mode then
+			currentPanel = nil
+		else
+			currentPanel = mode
+		end
+		gui:SetAttribute("Refresh", (gui:GetAttribute("Refresh") or 0) + 1)
+	end)
+	return b
+end
+
+sideButton("Loja", Color3.fromRGB(235, 180, 20), 1, "Shop")
+sideButton("Índice", Color3.fromRGB(40, 120, 220), 2, "Index")
+sideButton("Meus Dinos", Color3.fromRGB(50, 170, 80), 3, "Pets")
+sideButton("Fundir", Color3.fromRGB(150, 70, 200), 4, "Fusion")
+
+local moneyLabel = label(left, { Size = UDim2.new(1, 0, 0, 26), LayoutOrder = 5, Text = "$ 0", TextColor3 = Color3.fromRGB(110, 255, 120), TextSize = 20 })
+moneyLabel.TextStrokeTransparency = 0
+local incomeLabel = label(left, { Size = UDim2.new(1, 0, 0, 22), LayoutOrder = 6, Text = "+$0/s", TextColor3 = Color3.fromRGB(255, 235, 120) })
+incomeLabel.TextStrokeTransparency = 0
+local chestLabel = label(left, { Size = UDim2.new(1, 0, 0, 22), LayoutOrder = 7, Text = "Baú: pronto!", TextColor3 = Color3.fromRGB(255, 200, 60), TextSize = 14 })
+chestLabel.TextStrokeTransparency = 0
+local baseLabel = label(left, { Size = UDim2.new(1, 0, 0, 22), LayoutOrder = 8, Text = "Fazenda Nv 0", TextColor3 = Color3.fromRGB(150, 220, 255), TextSize = 14 })
+baseLabel.TextStrokeTransparency = 0
+
+---------------------------------------------------------------------
+-- Painel central
+---------------------------------------------------------------------
+local panel = make("Frame", {
+	AnchorPoint = Vector2.new(0.5, 0.5),
+	Position = UDim2.fromScale(0.5, 0.52),
+	Size = UDim2.fromScale(0.55, 0.7),
+	BackgroundColor3 = Color3.fromRGB(35, 35, 48),
+	Visible = false,
+}, gui)
+round(panel, 12)
+outline(panel, Color3.fromRGB(15, 15, 20), 3)
+make("UISizeConstraint", { MaxSize = Vector2.new(560, 420), MinSize = Vector2.new(300, 240) }, panel)
+
+local title = label(panel, {
+	Position = UDim2.new(0, 14, 0, 6),
+	Size = UDim2.new(1, -60, 0, 34),
+	Text = "",
+	TextSize = 22,
+})
+local closeBtn = button(panel, "X", Color3.fromRGB(200, 50, 50), {
+	AnchorPoint = Vector2.new(1, 0),
+	Position = UDim2.new(1, -8, 0, 6),
+	Size = UDim2.fromOffset(34, 34),
+})
+closeBtn.MouseButton1Click:Connect(function()
+	currentPanel = nil
+	gui:SetAttribute("Refresh", (gui:GetAttribute("Refresh") or 0) + 1)
+end)
+
+local function newScroll()
+	return make("ScrollingFrame", {
+		Position = UDim2.new(0, 10, 0, 46),
+		Size = UDim2.new(1, -20, 1, -56),
+		BackgroundTransparency = 1,
+		BorderSizePixel = 0,
+		ScrollBarThickness = 6,
+		CanvasSize = UDim2.new(),
+		AutomaticCanvasSize = Enum.AutomaticSize.Y,
+		Visible = false,
+	}, panel)
+end
+
+local listScroll = newScroll()
+make("UIListLayout", { Padding = UDim.new(0, 6), SortOrder = Enum.SortOrder.LayoutOrder }, listScroll)
+local gridScroll = newScroll()
+make("UIGridLayout", {
+	CellSize = UDim2.fromOffset(86, 86),
+	CellPadding = UDim2.fromOffset(8, 8),
+	SortOrder = Enum.SortOrder.LayoutOrder,
+}, gridScroll)
+
+local function clear(scroll)
+	for _, c in ipairs(scroll:GetChildren()) do
+		if c:IsA("GuiObject") then
+			c:Destroy()
+		end
+	end
+end
+
+local function row(order)
+	local r = make("Frame", {
+		Size = UDim2.new(1, -8, 0, 54),
+		BackgroundColor3 = Color3.fromRGB(52, 52, 70),
+		LayoutOrder = order,
+	}, listScroll)
+	round(r, 8)
+	return r
+end
+
+local function swatch(parent, color, gold)
+	local s = make("Frame", {
+		Position = UDim2.new(0, 8, 0.5, -20),
+		Size = UDim2.fromOffset(40, 40),
+		BackgroundColor3 = gold and Color3.fromRGB(255, 205, 50) or color,
+	}, parent)
+	round(s, 8)
+	outline(s, gold and Color3.fromRGB(255, 255, 255) or Color3.fromRGB(20, 20, 20), 2)
+	return s
+end
+
+---------------------------------------------------------------------
+-- Renderização dos painéis
+---------------------------------------------------------------------
+local function ownedCounts()
+	local counts = {}
+	if state then
+		for _, p in ipairs(state.Pets) do
+			if not p.Gold then
+				counts[p.Name] = (counts[p.Name] or 0) + 1
+			end
+		end
+	end
+	return counts
+end
+
+local function renderShop()
+	clear(listScroll)
+	for i, cfg in ipairs(Config.Pets) do
+		local r = row(i)
+		swatch(r, cfg.Color, false)
+		label(r, { Position = UDim2.new(0, 58, 0, 6), Size = UDim2.new(1, -170, 0, 22), Text = cfg.Name, TextSize = 18 })
+		label(r, {
+			Position = UDim2.new(0, 58, 0, 28),
+			Size = UDim2.new(1, -170, 0, 20),
+			Text = "+$" .. Config.format(cfg.Income) .. "/s",
+			TextColor3 = Color3.fromRGB(255, 235, 120),
+			TextSize = 14,
+		})
+		local afford = state and state.Money >= cfg.Price
+		local b = button(r, "$" .. Config.format(cfg.Price), afford and Color3.fromRGB(50, 170, 80) or Color3.fromRGB(110, 110, 120), {
+			AnchorPoint = Vector2.new(1, 0.5),
+			Position = UDim2.new(1, -8, 0.5, 0),
+			Size = UDim2.fromOffset(96, 36),
+		})
+		b.MouseButton1Click:Connect(function()
+			BuyRE:FireServer(cfg.Name)
+		end)
+	end
+end
+
+local function renderIndex()
+	clear(gridScroll)
+	local found, total = 0, #Config.Pets * 2
+	local order = 0
+	for _, cfg in ipairs(Config.Pets) do
+		for _, gold in ipairs({ false, true }) do
+			order += 1
+			local key = gold and (cfg.Name .. "_G") or cfg.Name
+			local known = state and state.Index[key]
+			if known then
+				found += 1
+			end
+			local cell = make("Frame", {
+				BackgroundColor3 = known and (gold and Color3.fromRGB(255, 205, 50) or cfg.Color) or Color3.fromRGB(20, 20, 26),
+				LayoutOrder = order,
+			}, gridScroll)
+			round(cell, 10)
+			outline(cell, Color3.fromRGB(15, 15, 20), 2)
+			label(cell, {
+				Size = UDim2.fromScale(1, 1),
+				Text = known and ((gold and "★ " or "") .. cfg.Name) or "?",
+				TextXAlignment = Enum.TextXAlignment.Center,
+				TextSize = known and 14 or 30,
+				TextColor3 = known and (gold and Color3.fromRGB(60, 40, 0) or Color3.new(0, 0, 0)) or Color3.fromRGB(90, 90, 100),
+			})
+		end
+	end
+	title.Text = "Índice  (" .. found .. "/" .. total .. ")"
+end
+
+local function renderPets()
+	clear(listScroll)
+	if not state or #state.Pets == 0 then
+		label(listScroll, { Size = UDim2.new(1, 0, 0, 40), Text = "Você ainda não tem dinossauros. Visite a Loja!" })
+		return
+	end
+	for i, p in ipairs(state.Pets) do
+		local cfg = Config.ByName[p.Name]
+		local r = row(i)
+		swatch(r, cfg.Color, p.Gold)
+		label(r, {
+			Position = UDim2.new(0, 58, 0, 6),
+			Size = UDim2.new(1, -170, 0, 22),
+			Text = (p.Gold and "★ " or "") .. p.Name,
+			TextSize = 18,
+		})
+		label(r, {
+			Position = UDim2.new(0, 58, 0, 28),
+			Size = UDim2.new(1, -170, 0, 20),
+			Text = "+$" .. Config.format(Config.petIncome(p)) .. "/s",
+			TextColor3 = Color3.fromRGB(255, 235, 120),
+			TextSize = 14,
+		})
+		local value = math.floor(cfg.Price * (p.Gold and Config.GoldMultiplier or 1) * Config.SellRatio)
+		local b = button(r, "Vender $" .. Config.format(value), Color3.fromRGB(200, 70, 70), {
+			AnchorPoint = Vector2.new(1, 0.5),
+			Position = UDim2.new(1, -8, 0.5, 0),
+			Size = UDim2.fromOffset(110, 36),
+			TextSize = 14,
+		})
+		b.MouseButton1Click:Connect(function()
+			SellRE:FireServer(p.Id)
+		end)
+	end
+	title.Text = "Meus Dinos  (" .. #state.Pets .. "/" .. state.Capacity .. ")"
+end
+
+local function renderFusion()
+	clear(listScroll)
+	local counts = ownedCounts()
+	for i, cfg in ipairs(Config.Pets) do
+		local have = counts[cfg.Name] or 0
+		local r = row(i)
+		swatch(r, cfg.Color, false)
+		label(r, { Position = UDim2.new(0, 58, 0, 6), Size = UDim2.new(1, -170, 0, 22), Text = cfg.Name, TextSize = 18 })
+		label(r, {
+			Position = UDim2.new(0, 58, 0, 28),
+			Size = UDim2.new(1, -170, 0, 20),
+			Text = have .. "/" .. Config.FuseAmount .. " comuns  →  Dourado x" .. Config.GoldMultiplier,
+			TextColor3 = Color3.fromRGB(255, 235, 120),
+			TextSize = 14,
+		})
+		local ready = have >= Config.FuseAmount
+		local b = button(r, "Fundir", ready and Color3.fromRGB(150, 70, 200) or Color3.fromRGB(110, 110, 120), {
+			AnchorPoint = Vector2.new(1, 0.5),
+			Position = UDim2.new(1, -8, 0.5, 0),
+			Size = UDim2.fromOffset(96, 36),
+		})
+		b.MouseButton1Click:Connect(function()
+			FuseRE:FireServer(cfg.Name)
+		end)
+	end
+end
+
+local titles = {
+	Shop = "Loja de Dinos",
+	Index = "Índice",
+	Pets = "Meus Dinos",
+	Fusion = "Máquina de Fusão",
+}
+
+local function renderPanel()
+	if not currentPanel then
+		panel.Visible = false
+		return
+	end
+	panel.Visible = true
+	title.Text = titles[currentPanel]
+	local isIndex = currentPanel == "Index"
+	listScroll.Visible = not isIndex
+	gridScroll.Visible = isIndex
+	if currentPanel == "Shop" then
+		renderShop()
+	elseif currentPanel == "Index" then
+		renderIndex()
+	elseif currentPanel == "Pets" then
+		renderPets()
+	elseif currentPanel == "Fusion" then
+		renderFusion()
+	end
+end
+
+gui:GetAttributeChangedSignal("Refresh"):Connect(renderPanel)
+
+---------------------------------------------------------------------
+-- Eventos do servidor
+---------------------------------------------------------------------
+local lastSig = ""
+
+local function signature(s)
+	local parts = {}
+	for _, p in ipairs(s.Pets) do
+		table.insert(parts, p.Id .. (p.Gold and "g" or "n"))
+	end
+	for _, cfg in ipairs(Config.Pets) do
+		table.insert(parts, s.Money >= cfg.Price and "1" or "0")
+	end
+	local n = 0
+	for _ in pairs(s.Index) do
+		n += 1
+	end
+	table.insert(parts, tostring(n))
+	table.insert(parts, tostring(s.Capacity))
+	return table.concat(parts, ",")
+end
+
+StateRE.OnClientEvent:Connect(function(s)
+	state = s
+	moneyLabel.Text = "$ " .. Config.format(s.Money)
+	incomeLabel.Text = "+$" .. Config.format(s.Income) .. "/s"
+	baseLabel.Text = "Fazenda Nv " .. s.BaseLevel .. " (" .. s.Capacity .. " vagas)"
+	if s.QuestGoal > 0 then
+		quest.Text = s.QuestIndex .. "/" .. s.QuestTotal .. "  " .. s.QuestText .. "  (" .. Config.format(s.QuestProgress) .. "/" .. Config.format(s.QuestGoal) .. ")"
+	else
+		quest.Text = s.QuestText
+	end
+	local sig = signature(s)
+	if sig ~= lastSig then
+		lastSig = sig
+		renderPanel()
+	end
+end)
+
+ToastRE.OnClientEvent:Connect(showToast)
+
+OpenRE.OnClientEvent:Connect(function(mode)
+	if titles[mode] then
+		currentPanel = mode
+		renderPanel()
+	end
+end)
+
+task.spawn(function()
+	while true do
+		task.wait(1)
+		if state then
+			local remaining = state.ChestNext - os.time()
+			if remaining > 0 then
+				chestLabel.Text = "Baú: " .. string.format("%d:%02d", remaining // 60, remaining % 60)
+			else
+				chestLabel.Text = "Baú: pronto!"
+			end
+		end
+	end
+end)
+]]></ProtectedString>
+</Properties></Item>
+</Item>
+</Item>
+<Item class="Lighting" referent="RBX278"><Properties>
+<string name="Name">Lighting</string>
+<double name="ClockTime">15</double>
+<float name="Brightness">2.5</float>
+<Color3 name="Ambient"><R>0.45</R><G>0.55</G><B>0.7</B></Color3>
+<Color3 name="OutdoorAmbient"><R>0.55</R><G>0.65</G><B>0.8</B></Color3>
+</Properties>
+<Item class="Atmosphere" referent="RBX279"><Properties>
+<string name="Name">Atmosphere</string>
+<float name="Density">0.35</float>
+<float name="Offset">0.1</float>
+<Color3 name="Color"><R>0.8</R><G>0.9</G><B>1</B></Color3>
+<Color3 name="Decay"><R>0.7</R><G>0.8</G><B>0.95</B></Color3>
+<float name="Glare">0</float>
+<float name="Haze">1.5</float>
+</Properties></Item>
+</Item>
+</roblox>
